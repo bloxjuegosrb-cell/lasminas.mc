@@ -1,0 +1,15 @@
+{
+  "itemGroup.minamod": "Mina Mod",
+  "item.minamod.taladro": "Taladro",
+  "item.minamod.dinamita": "Dinamita",
+  "item.minamod.pistola": "Pistola",
+  "item.minamod.municion": "Municion",
+  "item.minamod.billete": "Billete",
+  "item.minamod.totem_revivir": "Totem de reanimacion",
+  "entity.minamod.vagoneta": "Vagoneta",
+  "entity.minamod.npc": "Empleado de la mina",
+  "entity.minamod.amigo_falso": "Amigo",
+  "entity.minamod.monstruo": "Monstruo",
+  "key.minamod.talk": "Hablar (chat de voz)",
+  "key.categories.minamod": "Mina Mod"
+}

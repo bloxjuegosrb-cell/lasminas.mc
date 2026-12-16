@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="minamod"
+version="1.0.0"
+displayName="Mina Mod"
+description='''
+Mina cooperativa: lobby con tienda, ascensor, vagoneta, taladro y dinamita, niveles con metas y deuda,
+monstruos con la cara de tus amigos, chat de voz con la tecla U, estamina y animaciones. No necesita otros mods.
+'''
+
+[[dependencies.minamod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.minamod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
